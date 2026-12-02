@@ -48,4 +48,4 @@ O projeto está organizado em pacotes para garantir uma arquitetura limpa e orga
 
 ### 👨‍💻 Autor
 
-Desenvolvido por **Gabriel Andrade** — [LinkedIn](https://www.linkedin.com/in/gabrielandrdeli)   
+Desenvolvido por **Gabriel Andrade** — [LinkedIn][(https://www.linkedin.com/in/gabrielandradeli/)   
