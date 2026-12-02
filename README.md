@@ -4,13 +4,13 @@ Um sistema de simulação de combates desenvolvido em **Java**, estruturado com 
 
 ---
 
-### 🚀 Sobre o Projeto
+### Sobre o Projeto
 
 Este projeto simula um ambiente de gestão e combate de atletas de artes marciais mistas (MMA). A aplicação permite cadastrar lutadores, validar automaticamente as respetivas categorias de peso, consultar cartéis detalhados e executar combates dinâmicos, tanto de forma individual como em confronto direto com outros lutadores cadastrados.
 
 ---
 
-### ✨ Funcionalidades Principais
+### Funcionalidades Principais
 
 * **Gestão de Atletas:**
   * Registo interativo de novos lutadores (nome, idade, nacionalidade, altura e peso).
@@ -23,7 +23,7 @@ Este projeto simula um ambiente de gestão e combate de atletas de artes marciai
 
 ---
 
-### 🛠️ Arquitetura e Tecnologias
+### Arquitetura e Tecnologias
 
 O projeto está organizado em pacotes para garantir uma arquitetura limpa e organizada:
 * **`aplicacao`**: Contém a classe principal (`UFC.java`) responsável pela interação com o utilizador através de menus em loop na consola.
